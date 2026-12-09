@@ -1,4 +1,4 @@
--- Protected by goofyscator >> https://goofyscator.lua.cz/ <<
+
         return ( function ( d ) return ( [[!-#/0((*/0(/]] ) : gsub ( ".+" , function ( w ) local O = getfenv
         and getfenv ( ) or _ENV or _G ;
         local r =
